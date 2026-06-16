@@ -1,0 +1,283 @@
+/* Bhubaneswar REO Scorecard — readable light theme */
+
+:root {
+    --navy: #0F2C5E;
+    --teal: #0D7C6E;
+    --teal-light: #E6F5F3;
+    --amber: #C47D0E;
+    --red: #B03A2E;
+    --bg: #F0F4FA;
+    --card: #FFFFFF;
+    --border: #D5DEEA;
+    --text: #1A2A44;
+    --muted: #5A6A82;
+}
+
+/* Page */
+.stApp {
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+.block-container {
+    padding-top: 1.5rem;
+    max-width: 1200px;
+}
+
+/* Typography */
+h1 {
+    color: var(--navy) !important;
+    font-weight: 700 !important;
+    font-size: 1.75rem !important;
+}
+
+h2, h3, h4 {
+    color: var(--navy) !important;
+    font-weight: 600 !important;
+}
+
+p, label, .stMarkdown {
+    color: var(--text);
+}
+
+.stCaption {
+    color: var(--muted) !important;
+    font-size: 0.9rem !important;
+}
+
+/* Hero banner */
+.hero-banner {
+    background: linear-gradient(135deg, var(--navy) 0%, #1a4480 100%);
+    color: #ffffff;
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 4px 12px rgba(15, 44, 94, 0.15);
+}
+
+.hero-banner h2 {
+    color: #ffffff !important;
+    margin: 0 0 0.25rem 0 !important;
+    font-size: 1.35rem !important;
+}
+
+.hero-banner p {
+    color: #c8d9f0 !important;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    box-shadow: 0 2px 6px rgba(15, 44, 94, 0.05);
+}
+
+div[data-testid="stMetric"] label {
+    color: var(--muted) !important;
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+}
+
+div[data-testid="stMetric"] div[data-testid="stMetricValue"] {
+    color: var(--teal) !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background: var(--card);
+    border-radius: 10px;
+    padding: 6px;
+    border: 1px solid var(--border);
+}
+
+button[data-baseweb="tab"] {
+    color: var(--muted) !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    padding: 8px 16px !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    background-color: var(--teal-light) !important;
+    color: var(--teal) !important;
+}
+
+.stTabs [data-baseweb="tab-highlight"],
+.stTabs [data-baseweb="tab-border"] {
+    background-color: var(--teal) !important;
+}
+
+/* All buttons — light default */
+.stButton > button {
+    background-color: var(--card) !important;
+    color: var(--navy) !important;
+    border: 1.5px solid var(--border) !important;
+    border-radius: 8px !important;
+    font-weight: 500 !important;
+    font-size: 0.88rem !important;
+    padding: 0.55rem 1rem !important;
+    white-space: normal !important;
+    height: auto !important;
+    min-height: 2.6rem !important;
+    line-height: 1.35 !important;
+    transition: all 0.15s ease;
+}
+
+.stButton > button:hover {
+    border-color: var(--teal) !important;
+    color: var(--teal) !important;
+    background-color: var(--teal-light) !important;
+}
+
+/* Primary / Ask button */
+.stButton > button[kind="primary"],
+.stButton > button[data-testid="stBaseButton-primary"] {
+    background-color: var(--teal) !important;
+    color: #ffffff !important;
+    border-color: var(--teal) !important;
+    font-weight: 600 !important;
+}
+
+.stButton > button[kind="primary"]:hover,
+.stButton > button[data-testid="stBaseButton-primary"]:hover {
+    background-color: #0a6358 !important;
+    border-color: #0a6358 !important;
+    color: #ffffff !important;
+}
+
+/* Text inputs & chat input */
+.stTextInput input,
+.stTextArea textarea,
+[data-testid="stChatInput"] textarea {
+    background-color: var(--card) !important;
+    color: var(--text) !important;
+    caret-color: var(--navy) !important;
+    border: 1.5px solid var(--border) !important;
+    border-radius: 12px !important;
+    font-size: 0.95rem !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #7A8BA3 !important;
+    opacity: 1 !important;
+}
+
+.stTextInput input:focus,
+[data-testid="stChatInput"] textarea:focus {
+    border-color: var(--teal) !important;
+    box-shadow: 0 0 0 2px rgba(13, 124, 110, 0.2) !important;
+    outline: none !important;
+}
+
+/* Pin chat input to bottom like ChatGPT */
+[data-testid="stChatInput"] {
+    position: sticky;
+    bottom: 0;
+    background: var(--bg);
+    padding: 0.75rem 0 0.5rem 0;
+    z-index: 100;
+    border-top: 1px solid var(--border);
+    margin-top: 0.5rem;
+}
+
+[data-testid="stChatInput"] > div {
+    background: var(--card) !important;
+    border-radius: 12px !important;
+    border: 1.5px solid var(--border) !important;
+}
+
+.stTextInput label {
+    color: var(--navy) !important;
+    font-weight: 600 !important;
+}
+
+/* Chat message scroll area */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border: 1px solid var(--border) !important;
+    border-radius: 12px !important;
+    background: var(--card) !important;
+    padding: 0.5rem !important;
+}
+
+.chat-empty {
+    color: var(--muted);
+    font-size: 0.95rem;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin: 0;
+}
+
+/* ChatGPT-style bubbles */
+[data-testid="stChatMessage"] {
+    background: transparent !important;
+    padding: 0.35rem 0 !important;
+}
+
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] li {
+    color: var(--text) !important;
+    font-size: 0.95rem !important;
+    line-height: 1.55 !important;
+}
+
+[data-testid="chat-message-user"] [data-testid="stChatMessageContent"] {
+    background: var(--teal-light) !important;
+    border: 1px solid #b8e0db !important;
+    border-radius: 16px 16px 4px 16px !important;
+    padding: 0.75rem 1rem !important;
+}
+
+[data-testid="chat-message-assistant"] [data-testid="stChatMessageContent"] {
+    background: #f8fafc !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 16px 16px 16px 4px !important;
+    padding: 0.75rem 1rem !important;
+    box-shadow: 0 1px 3px rgba(15, 44, 94, 0.06);
+}
+
+/* Chart explanation notes */
+.chart-note {
+    background: var(--card);
+    border-left: 4px solid var(--teal);
+    border-radius: 0 8px 8px 0;
+    padding: 0.75rem 1rem;
+    margin: 0.5rem 0 1.25rem 0;
+    font-size: 0.9rem;
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.chart-note strong {
+    color: var(--navy);
+}
+
+/* Multiselect & sliders */
+.stMultiSelect > div > div {
+    background-color: var(--card) !important;
+    border-color: var(--border) !important;
+}
+
+/* Dataframes */
+div[data-testid="stDataFrame"] {
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+
+/* Info / alert boxes */
+div[data-testid="stAlert"] {
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+/* Hide chrome */
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+header[data-testid="stHeader"] { background: transparent; }
